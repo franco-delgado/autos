@@ -56,12 +56,11 @@ body {
     background-image: url('imagenes/paisaje-3.jpg');
     background-repeat: no-repeat;
     background-size: 100% 100%;
+    transform: scaleX(-1);
   }
   .imagen-principal{
-    height: 70%;
-    width: 85%;
-    margin-top: 15%;
-    margin-left: -13vh;
+    height: 100%;
+    width: 100%;
   }
   main{
     height: auto;
@@ -213,12 +212,11 @@ body {
     background-image: url('imagenes/paisaje-3.jpg');
     background-repeat: no-repeat;
     background-size: 100% 100%;
+    transform: scaleX(-1);
   }
   .imagen-principal{
-    height: 70%;
-    width: 85%;
-    margin-top: 15%;
-    margin-left: -13vh;
+    height: 100%;
+    width: 100%;
   }
   main{
     height: auto;
@@ -367,12 +365,11 @@ body {
     background-image: url('imagenes/paisaje-3.jpg');
     background-repeat: no-repeat;
     background-size: 100% 100%;
+    transform: scaleX(-1);
   }
   .imagen-principal{
-    height: 70%;
-    width: 85%;
-    margin-top: 20%;
-    margin-left: -8vh;
+    height: 100%;
+    width: 100%;
   }
   main{
     height: 80vh;
@@ -518,12 +515,11 @@ body {
     background-image: url('imagenes/paisaje-3.jpg');
     background-repeat: no-repeat;
     background-size: 100% 100%;
+    transform: scaleX(-1);
   }
   .imagen-principal{
-    height: 70%;
-    width: 85%;
-    margin-top: 18%;
-    margin-left: -8vh;
+    height: 100%;
+    width: 100%;
   }
   main{
     height: 80vh;
