@@ -1,0 +1,32 @@
+h2{
+    text-align: center;
+}
+.fichaTecnica{
+    height: auto;
+    width: 50vh;
+    margin: auto;
+}
+.modificar{
+    height: auto;
+    background: #c4c4c4;
+/*    border: solid 2px #000000;*/
+}
+.contenedor{
+    height: 10vh;
+    width: 100%;
+    margin-top: 2px;
+    padding: 0px;
+}
+.clase{
+    height: 88%;
+    width: 30%;
+    background-color: #d1d0d0;
+}
+.texto{
+    height: 88%;
+    width: 70%;
+    background-color: #a8a6a6;
+    color: #000000;
+    margin: 0;
+    text-align: left;
+}

@@ -1,0 +1,665 @@
+body {
+  background: radial-gradient(circle at center, #01010e, #030436, #030436);
+  margin: 0;
+  padding: 0;
+}
+.barraSuperior {
+  height: 10vh;
+  width: 100%;
+  display: grid;
+  grid-template-rows: 90% 10%;
+  top: 1px;
+  position: sticky;
+  z-index: 20;
+}
+.titulo {
+  height: 9vh;
+  width: 100%;
+  padding-top: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 92% 8%;
+  background: #010236a1;
+}
+h1 {
+  height: auto;
+  margin: 0;
+  color: #d9d9db;
+  text-align: center;
+  text-shadow: 3px 3px 5px #000000;
+  font-size: 36px;
+  text-align: center;
+}
+.menu {
+  height: 30px;
+  width: 30px;
+  margin: auto;
+  background-image: url(iconos/bars-solid.svg);
+  color:#d9d9db;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+/*.menu:hover {
+  filter: invert(50%) sepia(100%) saturate(2000%) hue-rotate(200deg);
+}
+.boton-desplegable{
+  background: transparent
+}*/
+.menuDesplegable {
+  width: 20vh;
+  top: 9vh;
+  right: 1px;
+  background-color: #020e52a1;
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  z-index: 19;
+}
+.botonesMenu1 {
+  height: 90%;
+  width: auto;
+  background-color: #020e52a1;
+  color: #e8e8eb;
+  text-shadow: 2px 2px 5px #01010e;
+  font-size: 18px;
+  display: none;
+}
+.botonesMenu2 {
+  height: 90%;
+  width: auto;
+  background-color: #020e52a1;
+  color: #e8e8eb;
+  text-shadow: 2px 2px 5px #01010e;
+  font-size: 18px;
+  display: none;
+}
+.botonesMenu3 {
+  height: 33%;
+  width: auto;
+  background-color: #020e52a1;
+  color: #e8e8eb;
+  text-shadow: 2px 2px 5px #01010e;
+  font-size: 18px;
+  display: none;
+}
+.botonesMenu4 {
+  height: 33%;
+  width: auto;
+  background-color: #020e52a1;
+  color: #e8e8eb;
+  text-shadow: 2px 2px 5px #01010e;
+  font-size: 18px;
+  display: none;
+}
+.botonesMenu5 {
+  height: 33%;
+  width: auto;
+  background-color: #020e52a1;
+  color: #e8e8eb;
+  text-shadow: 2px 2px 5px #01010e;
+  font-size: 18px;
+  display: none;
+}
+/*PRIMER CUERPO*/
+.imagen-principal {
+  height: 70vh;
+  width: 98%;
+  margin-top: 1px;
+  margin-left: 1%;
+  margin-right: 1%;
+  animation-name: animacionPrincipal;
+  animation-duration: 12s;
+  animation-iteration-count: infinite;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: relative;
+  grid-column: 1/2;
+}
+@keyframes animacionPrincipal {
+  0% {
+    background-image: url(imagenes/imagen1.jpg);
+  }
+  25% {
+    background-image: url(imagenes/imagen2.jpg);
+  }
+  50% {
+    background-image: url(imagenes/imagen3.jpg);
+  }
+  75% {
+    background-image: url(imagenes/imagen4.jpg);
+  }
+  100% {
+    background-image: url(imagenes/imagen1.jpg);
+  }
+}
+.conten-text-superior{
+  height: 100%;
+  width: 34%;
+  background: linear-gradient(to right, #030436, #030436a4,#03043609);
+}
+.text-superior{
+  font-size: 6vh;
+  color: #ffffffff;
+  text-shadow: 3px 3px 5px #000000;
+}
+/*SEGUNDO CUERPO*/
+h2 {
+  text-align: center;
+  color: #ffffff;
+  font-size: 4vh;
+}
+.modelosDisponibles {
+  height: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.modelos{
+  height: auto;
+  width: 96%;
+  margin-left: 2%;
+  margin-bottom: 6vh;
+  background-color: rgb(0, 1, 41);
+  display: grid;
+  grid-template-rows: 80% 20%;
+}
+.texto-de-model{
+  height: 100%;
+  width: 36%;
+  background: linear-gradient(to right, #030436, #030436b2,#03043609);
+}
+h3{
+  text-align: center;
+  font-size: 4vh;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.text-model{
+  font-size: 22px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  padding-left: 4%;
+  color: #000000;
+  text-shadow: 3px 3px 5px #ffffff;
+}
+.imagen-modelo1{
+  height: 60vh;
+  width: 96%;
+  margin-bottom: 6vh;
+  background-image: url("imagenes/imagen1.jpg");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+.imagen-modelo2{
+  height: 60vh;
+  width: 98%;
+  margin-bottom: 6vh;
+  background-image: url("imagenes/imagen2.jpg");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+.imagen-modelo3{
+  height: 60vh;
+  width: 98%;
+  margin-bottom: 6vh;
+  background-image: url("imagenes/imagen3.jpg");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+.imagen-modelo4{
+  height: 60vh;
+  width: 98%;
+  margin-bottom: 6vh;
+  background-image: url("imagenes/imagen4.jpg");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+/*TERCER CUERPO*/
+.marcas {
+  height: 60vh;
+  width: auto;
+  padding: 2px;
+  margin: 0;
+  background: transparent;
+  display: grid;
+  grid-template-rows: 20% 80%;
+}
+.h2Marcas {
+  height: auto;
+  color: #ffffff;
+  font-size: 22px;
+  text-align: center;
+}
+.lista {
+  width: auto;
+  display: grid;
+  grid-template-columns: 50% 50%;
+}
+.imagenMarca1 {
+  height: 16vh;
+  width: 16vh;
+  margin: auto;
+  background-image: url("logos/peugeot.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.imagenMarca2 {
+  height: 16vh;
+  width: 16vh;
+  margin: auto;
+  background-image: url("logos/fordjfif.jfif");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.imagenMarca3 {
+  height: 16vh;
+  width: 16vh;
+  margin: auto;
+  background-image: url("logos/vw.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.imagenMarca4 {
+  height: 16vh;
+  width: 16vh;
+  margin: auto;
+  background-image: url("logos/chevrolet.jpg");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+/*FOOTER*/
+footer {
+  height: auto;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 50% 50%;
+}
+h4 {
+  font-size: 18px;
+  margin: 2px;
+  color: #ffffff;
+}
+#footer-izquierdo {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-rows: 20% 80%;
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center; /* Centra verticalmente */
+}
+#contactos{
+  height: 100%;
+  width: 90%;
+  padding-bottom: 5vh;
+}
+#redes{
+  height: 100%;
+  width: 90%;
+  padding-bottom: 5vh;
+}
+#footer-derecho {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-rows: 20% 80%;
+  justify-content: center; /* Centra horizontalmente */
+  align-items: center; /* Centra verticalmente */
+}
+.divIcon {
+  height: 8vh;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 25% 75%;
+  align-items: center;
+}
+.img-icon {
+  height: 26px;
+  width: 26px;
+  margin-right: 3px;
+  background-color: antiquewhite;
+}
+.text-icon {
+  height: 26px;
+  width: 80%;
+  font-size: 2vh;
+  text-align: left;
+  color: antiquewhite;
+}
+
+@media screen and (max-width: 700px) {
+  .barraSuperior {
+    height: 6vh;
+    width: 100%;
+    margin-bottom: 3vh;
+    display: grid;
+    grid-template-rows: 90% 10%;
+    top: 1px;
+    position: sticky;
+    z-index: 20;
+  }
+  .titulo {
+    height: 8vh;
+    width: 100%;
+    padding-top: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 90% 10%;
+    background: #010236a1;
+  }
+  h1 {
+    height: auto;
+    color: #ffffff;
+    margin-top: 0;
+    font-size: 4vh;
+    text-align: center;
+  }
+  .menu {
+    height: 20px;
+    width: 26px;
+    margin: auto;
+    display: flex;
+    justify-content: auto;
+    align-items: center;
+    background: transparent;
+  }
+  .boton-desplegable{
+    height: 90%;
+    width: 90%;
+    background-color: transparent;
+    background-image: url(iconos/bars-solid.svg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    cursor: pointer;
+  }
+  .menuDesplegable {
+    width: 20vh;
+    top: 8vh;
+    background-color: #020e52a1;
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    z-index: 19;
+  }
+  .botonesMenu1 {
+    height: 90%;
+    width: auto;
+    background-color: #020e52a1;
+    color: #e8e8eb;
+    text-shadow: 2px 2px 5px #01010e;
+    font-size: 20px;
+    display: none;
+  }
+  .botonesMenu2 {
+    height: 90%;
+    width: auto;
+    background-color: #020e52a1;
+    color: #e8e8eb;
+    text-shadow: 2px 2px 5px #01010e;
+    color: #000000;
+    font-size: 20px;
+    display: none;
+  }
+  .botonesMenu3 {
+    height: 33%;
+    width: auto;
+    background-color: #020e52a1;
+    color: #e8e8eb;
+    text-shadow: 2px 2px 5px #01010e;
+    color: #000000;
+    font-size: 20px;
+    display: none;
+  }
+  .botonesMenu4 {
+    height: 90%;
+    width: auto;
+    background-color: #020e52a1;
+    color: #e8e8eb;
+    text-shadow: 2px 2px 5px #01010e;
+    color: #000000;
+    font-size: 20px;
+    display: none;
+  }
+  .botonesMenu5 {
+    height: 33%;
+    width: auto;
+    background-color: #020e52a1;
+    color: #e8e8eb;
+    text-shadow: 2px 2px 5px #01010e;
+    color: #000000;
+    font-size: 20px;
+    display: none;
+  }
+  /*PRIMER CUERPO*/
+  .imagen-principal {
+    height: 24vh;
+    width: 98%;
+    margin-top: 1px;
+    margin-left: 1%;
+    margin-right: 1%;
+    animation-name: animacionPrincipal;
+    animation-duration: 12s;
+    animation-iteration-count: infinite;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: relative;
+    grid-column: 1/2;
+  }
+  @keyframes animacionPrincipal {
+    0% {
+      background-image: url(imagenes/imagen1.jpg);
+    }
+    25% {
+      background-image: url(imagenes/imagen2.jpg);
+    }
+    50% {
+      background-image: url(imagenes/imagen3.jpg);
+    }
+    75% {
+      background-image: url(imagenes/imagen4.jpg);
+    }
+    100% {
+      background-image: url(imagenes/imagen1.jpg);
+    }
+  }
+  .conten-text-superior{
+    height: 100%;
+    width: 34%;
+    background: linear-gradient(to right, #030436, #030436a4,#03043609);
+  }
+  .text-superior{
+    padding-left: 8%;
+    font-size: 12px;
+    color: #ffffffff;
+    text-shadow: 3px 3px 5px #000000;
+  }
+  /*SEGUNDO CUERPO*/
+  h2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 3vh;
+  }
+  .modelosDisponibles {
+    height: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .modelos{
+    height: auto;
+    width: 96%;
+    margin-left: 2%;
+    margin-bottom: 6vh;
+    background-color: rgb(0, 1, 41);
+    display: grid;
+    grid-template-rows: 80% 20%;
+  }
+  .texto-de-model{
+    height: 100%;
+    width: 38%;
+    background: linear-gradient(to right, #030436, #030436b2,#03043609);
+  }
+  h3{
+    text-align: center;
+    margin: 0;
+    font-size: 2vh;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  }
+  .text-model{
+    font-size: 8px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding-left: 4%;
+    color: #000000;
+    text-shadow: 3px 3px 5px #ffffff;
+  }
+  .imagen-modelo1{
+    height: 26vh;
+    width: 90%;
+    margin-left: 5%;
+    margin-bottom: 6vh;
+    background-image: url("imagenes/imagen1.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  .imagen-modelo2{
+    height: 26vh;
+    width: 90%;
+    margin-left: 5%;
+    margin-bottom: 6vh;
+    background-image: url("imagenes/imagen2.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  .imagen-modelo3{
+    height: 26vh;
+    width: 90%;
+    margin-left: 5%;
+    margin-bottom: 6vh;
+    background-image: url("imagenes/imagen3.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  .imagen-modelo4{
+    height: 26vh;
+    width: 90%;
+    margin-left: 5%;
+    margin-bottom: 6vh;
+    background-image: url("imagenes/imagen4.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  /*TERCER CUERPO*/
+  .marcas {
+    height: 34vh;
+    width: auto;
+    padding: 2px;
+    margin: 0;
+    background: transparent;
+    display: grid;
+    grid-template-rows: 20% 80%;
+  }
+  .h2Marcas {
+    height: auto;
+    color: #ffffff;
+    font-size: 20px;
+    text-align: center;
+  }
+  .lista {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 50% 50%;
+  }
+  .imagenMarca1 {
+    height: 8vh;
+    width: 8vh;
+    margin: auto;
+    background-image: url("logos/peugeot.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+  .imagenMarca2 {
+    height: 8vh;
+    width: 8vh;
+    margin: auto;
+    background-image: url("logos/fordjfif.jfif");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+  .imagenMarca3 {
+    height: 8vh;
+    width: 8vh;
+    margin: auto;
+    background-image: url("logos/vw.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+  .imagenMarca4 {
+    height: 8vh;
+    width: 8vh;
+    margin: auto;
+    background-image: url("logos/chevrolet.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+  /*FOOTER*/
+  footer {
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  h4 {
+    font-size: 12px;
+    margin: 2px;
+    color: #ffffff;
+  }
+  #footer-izquierdo {
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 20% 80%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  #contactos{
+    height: 100%;
+    width: 90%;
+    margin-left: 6%;
+    padding-bottom: 5vh;
+  }
+  #redes{
+    height: 100%;
+    width: 90%;
+    padding-bottom: 5vh;
+  }
+  #footer-derecho {
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 20% 80%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .divIcon {
+    height: 7vh;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 25% 75%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .img-icon {
+    height: 20px;
+    width: 20px;
+    background-color: antiquewhite;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .text-icon {
+    width: 90%;
+    font-size: 10px;
+    text-align: left;
+    color: #ffffff;
+    text-shadow: 2px 2px #000000;
+  }
+}

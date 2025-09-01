@@ -1,0 +1,454 @@
+body {
+  background: #e6e6e6;
+  margin: 0;
+  padding: 0;
+}
+.barraSuperior {
+  height: 10vh;
+  width: 100%;
+  display: grid;
+  grid-template-rows: 90% 10%;
+  top: 1px;
+  position: sticky;
+  z-index: 20;
+}
+.titulo {
+  height: 9vh;
+  width: 100%;
+  padding-top: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 10% 90%;
+  background: #010236a1;
+}
+h1 {
+  height: auto;
+  color: #d9d9db;
+  font-size: 28px;
+  text-align: center;
+}
+.menu {
+  height: 30px;
+  width: 30px;
+  margin: auto;
+  background-image: url(../../iconos/back.svg);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+/*PRIMER CUERPO*/
+.imagen {
+  height: 6vh;
+  width: 6vh;
+}
+.imagen-principal {
+  height: 60vh;
+  width: auto;
+  margin: 0;
+  margin-top: 1px;
+  background-image: url(../../imagenes/carretera.jpg);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  position: relative;
+  grid-column: 1/2;
+}
+.conten-left {
+  height: 7vh;
+  width: 7vh;
+  top: 40%;
+  bottom: 40%;
+  left: 8px;
+  position: absolute;
+  cursor: pointer;
+}
+.left {
+  height: 5vh;
+  width: 5vh;
+  margin: 0;
+  background-color: #000000;
+  clip-path: polygon(55% 0, 8% 50%, 54% 100%, 46% 100%, 0 50%, 47% 0%);
+  cursor: pointer;
+}
+.conten-right {
+  height: 7vh;
+  width: 7vh;
+  top: 40%;
+  bottom: 40%;
+  right: 8px;
+  cursor: pointer;
+  position: absolute;
+}
+/*SEGUNDO CUERPO*/
+.marcas {
+  height: auto;
+  width: auto;
+  padding-left: 6px;
+  padding-bottom: 6px;
+  margin: 16px 0;
+  margin-bottom: 4vh;
+  background: #d8d8d8f5;
+}
+.h2Marcas {
+  height: auto;
+  color: #020202;
+  font-size: 22px;
+  text-align: center;
+}
+.editable {
+  height: auto;
+  width: 98%;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  margin-top: 2vh;
+  background: #d6d6d6e6;
+  display: grid;
+  grid-template-columns: 35% 65%;
+  cursor: default;
+}
+.editableReverse {
+  height: auto;
+  width: 98%;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  margin-top: 2vh;
+  background: #d6d6d6e6;
+  display: grid;
+  grid-template-columns: 65% 35%;
+  cursor: default;
+}
+.lista {
+  height: 20vh;
+  width: 100%;
+  margin-top: 4vh;
+  margin-left: 4px;
+  margin-bottom: 4vh;
+  display: grid;
+  grid-template-rows: 74% 26%;
+}
+.imagenMarca {
+  height: auto;
+  width: 90%;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  background: #d6d6d6e6;
+  border: solid 2px #000000;
+  display: grid;
+  grid-template-columns: 20% 80%;
+}
+.textos {
+  height: auto;
+  width: 95%;
+  padding-bottom: 4vh;
+  padding-left: 4px;
+  text-decoration: none;
+  display: grid;
+  grid-template-rows: 10% 90%;
+}
+.nuevoTextos {
+  width: 95%;
+  padding-left: 4px;
+  text-decoration: none;
+  display: grid;
+  grid-template-rows: 25% 75%;
+}
+.nombre {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  font-size: 18px;
+  color: #000000;
+  text-align: center;
+}
+.descripcion {
+  height: auto;
+  width: 100%;
+  padding-bottom: 2vh;
+  font-size: 12px;
+  color: #000000;
+  text-decoration: none;
+}
+#text {
+  margin-bottom: 2vh;
+}
+.cargar {
+  height: 5vh;
+  width: 11vh;
+  margin-top: 0;
+  padding: 6px;
+}
+.imgDescripcion {
+  height: 80%;
+  width: 80%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  border-radius: 20px;
+}
+.contenImagenReverse {
+  height: auto;
+  width: 100%;
+  padding-right: 2px;
+}
+.imgDescripcionReverse {
+  height: 80%;
+  width: 80%;
+  float: right;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  border-radius: 20px;
+}
+.nuevaImgDescripcion {
+  height: 100%;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+}
+/*CARRUCEL*/
+.carousel-container {
+  overflow: hidden; /* Oculta el contenido que se desborda */
+  width: 100%; /* Ancho del contenedor */
+  margin: 0;
+  position: relative;
+}
+.carousel {
+  display: flex; /* Muestra las imágenes en una línea horizontal */
+  animation: desplazar 18s linear infinite; /* Define la animación*/
+}
+.salida {
+  flex: 1;
+  height: auto;
+  width: 86%; /* Ancho de cada imagen */
+  margin: 0 4vh;
+}
+@keyframes desplazar {
+  0% {
+    transform: translateX(100%); /* Comienza desde la derecha */
+  }
+  100% {
+    transform: translateX(-130%); /* Termina a la izquierda */
+  }
+}
+/*FOOTER*/
+#footer {
+  height: 40vh;
+  width: 100%;
+  margin-top: 3vh;
+  background-color: rgb(154, 187, 209);
+  display: grid;
+  grid-template-columns: 50% 50%;
+}
+h3 {
+  margin: 0;
+  font-size: 14px;
+}
+#footer-izquierdo {
+  height: 90%;
+  width: 90%;
+  margin-left: 10%;
+  margin: auto;
+}
+#footer-derecho {
+  height: 90%;
+  width: 100%;
+  margin: auto;
+}
+.contactos {
+  height: 90%;
+  width: 98%;
+  display: grid;
+  grid-template-rows: 33% 34% 33%;
+}
+.redes {
+  height: 90%;
+  width: 98%;
+  display: grid;
+  grid-template-rows: 33% 34% 33%;
+}
+.divIcon {
+  height: 3vh;
+  padding: auto;
+  display: grid;
+  grid-template-columns: 20% 80%;
+}
+.icon {
+  height: 4vh;
+  width: 4vh;
+}
+.pIcon {
+  margin: auto;
+  margin-left: 4px;
+  font-size: 15px;
+  text-align: left;
+}
+
+@media only screen and (max-width: 500px) {
+  .barraSuperior {
+    height: 6vh;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 90% 10%;
+    top: 1px;
+    position: sticky;
+    z-index: 20;
+  }
+  .titulo {
+    height: 7vh;
+    width: 100%;
+    padding-top: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 10% 90%;
+    background: #7c7c7c94;
+  }
+  h1 {
+    height: auto;
+    margin: 0;
+    color: #f8c211;
+    font-size: 40px;
+    text-align: center;
+  }
+  .menu {
+    height: 36px;
+    width: 36px;
+    margin: auto;
+    background-image: url(../../iconos/back.svg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    cursor: pointer;
+  }
+  /*PRIMER CUERPO*/
+  .imagen-principal {
+    height: 30vh;
+    width: auto;
+    margin: 0;
+    margin-top: 10px;
+    background-image: url(../../imagenes/carretera.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: relative;
+    grid-column: 1/2;
+  }
+  /*SEGUNDO CUERPO*/
+  .marcas {
+    height: auto;
+    width: auto;
+    padding: 2px;
+    margin: 16px 0;
+    background: #d8d8d8f5;
+  }
+  .h2Marcas {
+    height: auto;
+    color: #020202;
+    font-size: 40px;
+    text-align: center;
+  }
+  .editable {
+    height: auto;
+    width: 98%;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin-top: 2vh;
+    background: #d6d6d6e6;
+    display: flex;
+    flex-direction: column-reverse;
+  }
+  .editableReverse {
+    height: auto;
+    width: 98%;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin-top: 2vh;
+    background: #d6d6d6e6;
+    display: flex;
+    flex-direction: column;
+  }
+  .imgDescripcionReverse {
+    height: 80%;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    border-radius: 20px;
+  }
+  .lista {
+    width: auto;
+    margin-left: 4px;
+  }
+  .imagenMarca {
+    height: auto;
+    width: 90%;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    margin-bottom: 18px;
+    background: #d6d6d6e6;
+    border: solid 2px #000000;
+    display: grid;
+    grid-template-columns: 25% 75%;
+    cursor: pointer;
+  }
+  .imgDescripcion {
+    height: auto;
+    width: 90%;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  .descropcion {
+    width: 94%;
+    font-size: 20px;
+    color: #000000;
+  }
+  /*FOOTER*/
+  #footer {
+    height: 40vh;
+    width: 100%;
+    background-color: rgb(154, 187, 209);
+    display: grid;
+    grid-template-columns: 50% 50%;
+  }
+  h3 {
+    margin: 0;
+    font-size: 2vh;
+  }
+  #footer-izquierdo {
+    height: 80%;
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-rows: 20% 80%;
+  }
+  #footer-derecho {
+    height: 80%;
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-rows: 20% 80%;
+  }
+  .contactos {
+    height: 90%;
+    width: 90%;
+    display: grid;
+    grid-template-rows: 33% 34% 33%;
+  }
+  .redes {
+    height: 90%;
+    width: 90%;
+    display: grid;
+    grid-template-rows: 33% 34% 33%;
+  }
+  .divIcon {
+    height: 3vh;
+    width: 90%;
+    font-size: 28px;
+    padding: auto;
+    display: grid;
+    grid-template-columns: 10% 90%;
+  }
+  .icon {
+    height: 2vh;
+    width: 3vh;
+  }
+  .pIcon {
+    width: 90%;
+    margin: auto;
+    font-size: 2vh;
+    text-align: left;
+  }
+}

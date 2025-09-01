@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <!--link rel="stylesheet" href="style.css"-->
+  <title>Document</title>
+</head>
+
+<body>
+  <div class="barraSuperior">
+    <div class="titulo">
+      <div class="menu" onclick="back()"></div>
+      <h1 title="titulo">concesionaria</h1>
+    </div>
+  </div>
+  <!--fin de encabezado-->
+  <div class="cuerpoPrincipal">
+    <div class="left">
+      <h3>Filtrar por</h3>
+      <form class="contOpcion">
+        <label for="marca1">Marca 1</label>
+        <input type="checkbox" class="opciones" onclick="click1()">
+      </form>
+      <form class="contOpcion">
+        <label for="marca2">Marca 2</label>
+        <input type="checkbox" class="opciones" onclick="click2()">
+      </form>
+      <form class="contOpcion">
+        <label for="marca3">Marca 3</label>
+        <input type="checkbox" class="opciones" onclick="click3()">
+      </form>
+      <form class="contOpcion">
+        <label for="marca4">Marca 4</label>
+        <input type="checkbox" class="opciones" onclick="click4()">
+      </form>
+
+    </div>
+    <div class="right">
+      <h2 class="h2Marcas">Marcas con las que trabajamos</h2>
+      <div class="lista">
+        <div class="imagenMarca marca1">Marca 1</div>
+        <div class="imagenMarca marca1">Marca 1</div>
+        <div class="imagenMarca marca1">Marca 1</div>
+        <div class="imagenMarca marca1">Marca 1</div>
+        <div class="imagenMarca marca2">Marca 2</div>
+        <div class="imagenMarca marca2">Marca 2</div>
+        <div class="imagenMarca marca2">Marca 2</div>
+        <div class="imagenMarca marca2">Marca 2</div>
+        <div class="imagenMarca marca3">Marca 3</div>
+        <div class="imagenMarca marca3">Marca 3</div>
+        <div class="imagenMarca marca3">Marca 3</div>
+        <div class="imagenMarca marca4">Marca 4</div>
+        <div class="imagenMarca marca4">Marca 4</div>
+        <div class="imagenMarca marca4">Marca 4</div>
+        <div class="imagenMarca marca4">Marca 4</div>
+        <div class="imagenMarca marca4">Marca 4</div>
+        <div class="imagenMarca marca4">Marca 4</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer">
+    <div id="footer-izquierdo">
+      <h3>CONTACTOS Y DIRECCON</h3>
+      <div id="contactos">
+        <div class="divIcon">
+          <img src="../iconos/phone.svg">
+          <p class="pIcon">TEL: ************</p>
+        </div>
+        <div class="divIcon">
+          <img src="../iconos/message.svg">
+          <p class="pIcon">Email: ****@****.com</p>
+        </div>
+        <div class="divIcon">
+          <img src="../iconos/map-location-dot.svg">
+          <p class="pIcon">Dir: **************</p>
+        </div>
+      </div>
+    </div>
+    <div id="footer-derecho">
+      <h3>REDES SOCIALES</h3>
+      <div id="redes">
+        <div class="divIcon">
+          <img src="../iconos/square-facebook.svg">
+          <p class="pIcon">Facebook</p>
+        </div>
+        <div class="divIcon">
+          <img src="../iconos/square-twitter.svg">
+          <p class="pIcon">Twitter</p>
+        </div>
+        <div class="divIcon">
+          <img class="icon" src="../iconos/square-instagram.svg">
+          <p class="pIcon">Instagram</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="code.js"></script>
+</body>
+
+</html>

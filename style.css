@@ -1,0 +1,618 @@
+body {
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  header {
+    height: 90vh;
+    width: 100%;
+    margin: 0;
+    background: linear-gradient(to bottom, #1417c7, #030436);
+    display: grid;
+    grid-template-rows: 20% 80%;
+  }
+
+  h1 {
+    height: 6vh;
+    width: 96%;
+    margin-top: 0;
+    font-size: 3em;
+    text-align: center;
+    color: #ffffff;
+    cursor: default;
+    text-shadow: 2px 4px 5px #000000;
+  }
+  .conten-superior{
+    margin-bottom: 5vh;
+    display: grid;
+    grid-template-rows: 60% 40%;
+  }
+  .izquierda{
+  height: 100%;
+  width: auto;
+  padding-left: 0;
+  padding-right: 8px;
+  }
+  .textoPrincipal {
+    height: auto;
+    width: 96%;
+    padding: 1vh 0;
+    margin: 0;
+    margin-top: 2vh;
+    font-size: 18px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 2px 4px 5px #000000;
+  }
+  .derecha{
+    height: 100%;
+    width: 100%;
+  }
+  .conten-imagen{
+    height: 98%;
+    width: 60%;
+    margin-left: 24%;
+    border: solid 6px #000000;
+    background-image: url('imagenes/paisaje-3.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  .imagen-principal{
+    height: 70%;
+    width: 85%;
+    margin-top: 15%;
+    margin-left: -13vh;
+  }
+  main{
+    height: auto;
+    width: 100%;
+    padding-bottom: 4vh;
+    margin: 0;
+    background: radial-gradient(circle at center, #01010e, #030436, #030436);
+    display: grid;
+    grid-template-rows: 80% 20%;
+  }
+  .texto-main{
+    height: 96%;
+    margin: 4vh;
+    font-size: 14px;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px #000000;
+    cursor: default;
+  }
+  .contenedorBotones {
+    height: auto;
+    width: 90%;
+    margin: auto;
+    margin-top: 4vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Ajuste para que las columnas ocupen el mismo espacio */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    padding: 0; /* Elimina el padding innecesario */
+  }
+  button {
+    height: 10vh;
+    width: 80%;
+    background: #ffffff;
+    box-shadow: 5px 5px 5px #000000;
+    border: 2px solid #000000;
+    border-radius: 10%;
+    font-size: 80%;
+    cursor: pointer;
+    justify-self: center; /* Centra cada botón horizontalmente dentro de su celda */
+    align-self: center; /* Centra cada botón verticalmente dentro de su celda */
+  }
+  button:hover {
+    border: 2px solid #ffffff;
+    background-color: #050016; /* Color del botón al pasar el cursor */
+    color: #ffffff; /* Color del texto al pasar el cursor */
+  }
+  /*FOOTER*/
+  footer{
+    height: 25vh;
+    width: 100%;
+    background: linear-gradient(to bottom, #030436, #1417c7);
+  }
+  .conten-footer{
+    height: auto;
+    width: auto;
+    display: grid;
+    grid-template-columns: 50% 50%;
+  }
+  .foot-izquierdo{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 50% 50%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .foot-derecho{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 50% 50%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .conten-contact{
+    height: 8vh;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 2vh;
+  }
+  .img-contac{
+    height: 18px;
+    width: 18px;
+    margin-right: 3px;
+    background-color: antiquewhite;
+  }
+  .text-contac{
+    margin-left: 3px;
+    text-align: left;
+    font-size: 13px;
+    color: #ffffff;
+    text-shadow: 2px 2px #000000;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 800px) {
+  header {
+    height: 90vh;
+    width: 100%;
+    margin: 0;
+    background: linear-gradient(to bottom, #1417c7, #030436);
+    display: grid;
+    grid-template-rows: 20% 80%;
+  }
+
+  h1 {
+    height: 6vh;
+    width: 96%;
+    margin-top: 0;
+    font-size: 3em;
+    text-align: center;
+    color: #ffffff;
+    cursor: default;
+    text-shadow: 2px 4px 5px #000000;
+  }
+  .conten-superior{
+    margin-bottom: 5vh;
+    display: grid;
+    grid-template-rows: 60% 40%;
+  }
+  .izquierda{
+  height: 100%;
+  width: auto;
+  padding-left: 0;
+  padding-right: 8px;
+  }
+  .textoPrincipal {
+    height: auto;
+    width: 96%;
+    padding: 1vh 0;
+    margin: 0;
+    margin-top: 2vh;
+    font-size: 18px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 2px 4px 5px #000000;
+  }
+  .derecha{
+    height: 100%;
+    width: 100%;
+  }
+  .conten-imagen{
+    height: 98%;
+    width: 60%;
+    margin-left: 24%;
+    border: solid 6px #000000;
+    background-image: url('imagenes/paisaje-3.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  .imagen-principal{
+    height: 70%;
+    width: 85%;
+    margin-top: 15%;
+    margin-left: -13vh;
+  }
+  main{
+    height: auto;
+    width: 100%;
+    padding-bottom: 4vh;
+    margin: 0;
+    background: radial-gradient(circle at center, #01010e, #030436, #030436);
+    display: grid;
+    grid-template-rows: 80% 20%;
+  }
+  .texto-main{
+    height: 96%;
+    margin: 4vh;
+    font-size: 14px;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px #000000;
+    cursor: default;
+  }
+  .contenedorBotones {
+    height: auto;
+    width: 90%;
+    margin: auto;
+    margin-top: 4vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Ajuste para que las columnas ocupen el mismo espacio */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    padding: 0; /* Elimina el padding innecesario */
+  }
+  button {
+    height: 10vh;
+    width: 80%;
+    background: #ffffff;
+    box-shadow: 5px 5px 5px #000000;
+    border: 2px solid #000000;
+    border-radius: 10%;
+    font-size: 80%;
+    cursor: pointer;
+    justify-self: center; /* Centra cada botón horizontalmente dentro de su celda */
+    align-self: center; /* Centra cada botón verticalmente dentro de su celda */
+  }
+  button:hover {
+    border: 2px solid #ffffff;
+    background-color: #050016; /* Color del botón al pasar el cursor */
+    color: #ffffff; /* Color del texto al pasar el cursor */
+  }
+  /*FOOTER*/
+  footer{
+    height: 25vh;
+    width: 100%;
+    background: linear-gradient(to bottom, #030436, #1417c7);
+  }
+  .conten-footer{
+    height: auto;
+    width: auto;
+    display: grid;
+    grid-template-columns: 50% 50%;
+  }
+  .foot-izquierdo{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 50% 50%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .foot-derecho{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 50% 50%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .conten-contact{
+    height: 8vh;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 2vh;
+  }
+  .img-contac{
+    height: 18px;
+    width: 18px;
+    margin-right: 3px;
+    background-color: antiquewhite;
+  }
+  .text-contac{
+    margin-left: 3px;
+    text-align: left;
+    font-size: 13px;
+    color: #ffffff;
+    text-shadow: 2px 2px #000000;
+  }}
+
+@media (min-width: 801px) and (max-width: 1025px) {
+  header {
+    height: 60vh;
+    width: 100%;
+    margin: 0;
+    background: linear-gradient(to bottom, #1417c7, #030436);
+    display: grid;
+    grid-template-rows: 20% 80%;
+  }
+  h1 {
+    height: 7vh;
+    width: 96%;
+    margin-top: 0;
+    font-size: 3em;
+    text-align: center;
+    color: #ffffff;
+    cursor: default;
+    text-shadow: 2px 4px 5px #000000;
+  }
+  .conten-superior{
+    display: grid;
+    grid-template-columns: 55% 45%;
+  }
+  .izquierda{
+  height: 100%;
+  width: 100%;
+  padding-left: 0;
+  padding-right: 8px;
+  }
+  .textoPrincipal {
+    height: auto;
+    width: 96%;
+    padding: 1vh 0;
+    margin: 0;
+    margin-top: 2vh;
+    font-size: 24px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 2px 4px 5px #000000;
+  }
+  .derecha{
+    height: 100%;
+    width: 100%;
+  }
+  .conten-imagen{
+    height: 90%;
+    width: 90%;
+    margin-left: 7%;
+    border: solid 6px #000000;
+    background-image: url('imagenes/paisaje-3.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  .imagen-principal{
+    height: 70%;
+    width: 85%;
+    margin-top: 20%;
+    margin-left: -8vh;
+  }
+  main{
+    height: 80vh;
+    width: 100%;
+    margin: 0;
+    background: radial-gradient(circle at center, #01010e, #030436, #030436);
+    display: grid;
+    grid-template-rows: 60% 40%;
+  }
+  .texto-main{
+    margin: 0 4vh;
+    font-size: 18px;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px #000000;
+    cursor: default;
+  }
+  .contenedorBotones {
+    height: 10vh;
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Ajuste para que las columnas ocupen el mismo espacio */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    padding: 0; /* Elimina el padding innecesario */
+  }
+  button {
+    height: 15vh;
+    width: 40vh;
+    background: #ffffff;
+    box-shadow: 5px 5px 5px #000000;
+    border: 2px solid #000000;
+    border-radius: 10%;
+    font-size: 24px;
+    cursor: pointer;
+    justify-self: center; /* Centra cada botón horizontalmente dentro de su celda */
+    align-self: center; /* Centra cada botón verticalmente dentro de su celda */
+  }
+  button:hover {
+    border: 2px solid #ffffff;
+    background-color: #050016; /* Color del botón al pasar el cursor */
+    color: #ffffff; /* Color del texto al pasar el cursor */
+  }
+  /*FOOTER*/
+  footer{
+    height: 26vh;
+    width: 100%;
+    background: linear-gradient(to bottom, #030436, #1417c7);
+  }
+  .conten-footer{
+    height: auto;
+    width: auto;
+    display: grid;
+    grid-template-columns: 50% 50%;
+  }
+  .foot-izquierdo{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 50% 50%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .foot-derecho{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 50% 50%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .conten-contact{
+    height: 8vh;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 2vh;
+  }
+  .img-contac{
+    height: 22px;
+    width: 22px;
+    margin-right: 3px;
+    background-color: antiquewhite;
+  }
+  .text-contac{
+    margin-left: 3px;
+    font-size: 14px;
+    text-align: left;
+    color: #ffffff;
+    text-shadow: 2px 2px #000000;
+  }
+}
+
+@media (min-width: 1026px) {
+  header {
+    height: 60vh;
+    width: 100%;
+    margin: 0;
+    background: linear-gradient(to bottom, #1417c7, #030436);
+    display: grid;
+    grid-template-rows: 20% 80%;
+  }
+  h1 {
+    height: 7vh;
+    width: 96%;
+    margin-top: 0;
+    font-size: 3em;
+    text-align: center;
+    color: #ffffff;
+    cursor: default;
+    text-shadow: 2px 4px 5px #000000;
+  }
+  .conten-superior{
+    display: grid;
+    grid-template-columns: 55% 45%;
+  }
+  .izquierda{
+  height: 100%;
+  width: 100%;
+  padding-left: 0;
+  padding-right: 8px;
+  }
+  .textoPrincipal {
+    height: auto;
+    width: 96%;
+    padding: 1vh 0;
+    margin: 0;
+    margin-top: 2vh;
+    font-size: 24px;
+    color: #ffffff;
+    text-align: center;
+    text-shadow: 2px 4px 5px #000000;
+  }
+  .derecha{
+    height: 100%;
+    width: 100%;
+  }
+  .conten-imagen{
+    height: 90%;
+    width: 90%;
+    border: solid 6px #000000;
+    background-image: url('imagenes/paisaje-3.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+  }
+  .imagen-principal{
+    height: 70%;
+    width: 85%;
+    margin-top: 18%;
+    margin-left: -8vh;
+  }
+  main{
+    height: 80vh;
+    width: 100%;
+    margin: 0;
+    background: radial-gradient(circle at center, #01010e, #030436, #030436);
+    display: grid;
+    grid-template-rows: 60% 40%;
+  }
+  .texto-main{
+    margin: 8vh 4vh;
+    font-size: 19px;
+    color: #ffffff;
+    text-shadow: 2px 2px 4px #000000;
+    cursor: default;
+  }
+  .contenedorBotones {
+    height: 10vh;
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Ajuste para que las columnas ocupen el mismo espacio */
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    padding: 0; /* Elimina el padding innecesario */
+  }
+  button {
+    height: 15vh;
+    width: 40vh;
+    background: #ffffff;
+    box-shadow: 5px 5px 5px #000000;
+    border: 2px solid #000000;
+    border-radius: 10%;
+    font-size: 24px;
+    cursor: pointer;
+    justify-self: center; /* Centra cada botón horizontalmente dentro de su celda */
+    align-self: center; /* Centra cada botón verticalmente dentro de su celda */
+  }
+  button:hover {
+    border: 2px solid #ffffff;
+    background-color: #050016; /* Color del botón al pasar el cursor */
+    color: #ffffff; /* Color del texto al pasar el cursor */
+  }
+  /*FOOTER*/
+  footer{
+    height: 30vh;
+    width: 100%;
+    background: linear-gradient(to bottom, #030436, #1417c7);
+  }
+  .conten-footer{
+    height: auto;
+    width: auto;
+    display: grid;
+    grid-template-columns: 50% 50%;
+  }
+  .foot-izquierdo{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 50% 50%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .foot-derecho{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-rows: 50% 50%;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+  }
+  .conten-contact{
+    height: 8vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 2vh;
+  }
+  .img-contac{
+    height: 26px;
+    width: 26px;
+    margin-right: 3px;
+    background-color: antiquewhite;
+  }
+  .text-contac{
+    margin-left: 3px;
+    text-align: left;
+    color: #ffffff;
+    text-shadow: 2px 2px #000000;
+  }
+}
